@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101616">
+  <meta name="description" content="Vyntrix — The Code Key is a friendly code review workspace with simple, local demo checks.">
+  <title>Vyntrix — The Code Key</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to workspace</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Workspace sidebar">
+      <a class="brand" href="#overview" data-view="overview" aria-label="Vyntrix — The Code Key home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-word">Vyntrix<span>THE CODE KEY</span></span>
+      </a>
+
+      <div class="workspace-picker">
+        <span class="workspace-icon" aria-hidden="true">W</span>
+        <span class="workspace-copy"><small>YOUR WORKSPACE</small><strong>Code workshop</strong></span>
+        <span class="picker-chevron" aria-hidden="true">⌄</span>
+      </div>
+
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-link active" data-view="overview" aria-current="page"><span class="nav-index">01</span><span>Overview</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
+        <button class="nav-link" data-view="analyzer"><span class="nav-index">02</span><span>Code analyzer</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
+        <button class="nav-link" data-view="history"><span class="nav-index">03</span><span>Review history</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
+      </nav>
+
+      <div class="sidebar-spacer"></div>
+      <div class="local-card">
+        <span class="local-spark" aria-hidden="true">✳</span>
+        <strong>A little more clarity.</strong>
+        <p>Run a quick review and get a few friendly pointers.</p>
+        <button class="side-cta" data-view="analyzer">Let's solve <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="profile-row">
+        <span class="avatar" aria-hidden="true">D</span>
+        <span><strong>Demo workspace</strong><small>Local prototype</small></span>
+        <span class="profile-dots" aria-hidden="true">···</span>
+      </div>
+      <div class="sidebar-bottomline"><span>VYNTRIX / THE CODE KEY</span><span>BUILT FOR BETTER CODE</span></div>
+    </aside>
+
+    <main class="main" id="mainContent">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+        <div class="breadcrumb"><span>WORKSPACE</span><b aria-hidden="true">/</b><strong id="crumb">Workbench</strong></div>
+        <div class="top-actions">
+          <span class="local-status"><i aria-hidden="true"></i> Running locally</span>
+          <span class="top-divider" aria-hidden="true"></span>
+          <button class="top-help" type="button" title="About this prototype" aria-label="About this prototype">?</button>
+          <span class="top-avatar" aria-hidden="true">D</span>
+        </div>
+      </header>
+
+      <div class="view-stack" id="viewStack">
+      <section class="view active" id="view-overview" aria-labelledby="overviewTitle">
+        <div class="hero-workbench">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> A FRIENDLIER CODE WORKSHOP</p>
+            <h1 id="overviewTitle" tabindex="-1">Make good code.<br><span>Make it feel good.</span></h1>
+            <p class="hero-description">A calm little place to inspect your code, spot a few rough edges, and keep learning as you build.</p>
+            <div class="hero-actions">
+              <button class="primary-btn" data-view="analyzer"><span>Let's solve</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+              <button class="text-link" data-scroll-to="overviewMetrics"><span class="play-mark" aria-hidden="true">↓</span> Explore the workshop</button>
+            </div>
+            <div class="hero-proof"><span class="proof-line"></span><span>SMALL CHECKS. CLEARER NEXT STEPS.</span></div>
+          </div>
+
+          <div class="scene-wrap">
+            <div class="scene-topline"><span>VYNTRIX / WORKBENCH</span><span class="scene-live"><i></i> READY</span></div>
+            <div class="workbench-scene" id="workbenchScene" role="img" aria-label="A tiny retro coding workshop with a beige computer, teal code screen, keyboard, floppy disk, handheld console, posters, and a warm desk lamp.">
+              <div class="scene-world" aria-hidden="true">
+                <div class="scene-wall"></div>
+                <div class="scene-glow"></div>
+                <div class="wall-shelf shelf-one"><span class="shelf-book"></span><span class="shelf-book"></span><span class="shelf-cartridge"></span><span class="shelf-tiny-lamp"></span></div>
+                <div class="poster poster-left"><span>MAKE</span><strong>IT<br>WORK</strong><i>THEN MAKE IT CLEAR</i></div>
+                <div class="poster poster-right"><span class="poster-sun"></span><strong>0101<br>0010</strong><i>CODE / CARE / REPEAT</i></div>
+                <div class="wall-pin pin-one"></div><div class="wall-pin pin-two"></div>
+                <div class="desk-shadow"></div>
+                <div class="desk-top"><div class="desk-grain"></div><div class="desk-front"></div></div>
+                <div class="cable cable-a"></div><div class="cable cable-b"></div>
+                <div class="desk-lamp"><span class="lamp-base"></span><span class="lamp-stem"></span><span class="lamp-head"></span><span class="lamp-light"></span></div>
+                <div class="macintosh">
+                  <div class="mac-shell">
+                    <div class="mac-bezel">
+                      <div class="mac-screen">
+                        <div class="screen-top"><span>vyntrix / review.js</span><i></i></div>
+                        <div class="screen-code"><b>01</b><span><i>const</i> review = <em>() =&gt; {</em></span><b>02</b><span class="indent"><i>check</i>(cleanCode);</span><b>03</b><span><em>};</em></span><b>04</b><span class="screen-cursor">_</span></div>
+                        <div class="screen-scanline"></div>
+                      </div>
+                      <div class="mac-lip"><span>VYNTRIX</span><i></i></div>
+                    </div>
+                    <div class="mac-floppy"><span></span></div>
+                    <div class="mac-badge"><span class="badge-mark">✳</span><span>CHECK<br>YOUR CODE</span></div>
+                  </div>
+                  <div class="mac-neck"></div><div class="mac-foot"></div>
+                </div>
+                <div class="keyboard"><div class="key-row"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="key-row"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="key-row"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="key-row key-row-bottom"><i></i><i></i><i></i><i></i><i class="space-key"></i><i></i><i></i></div></div>
+                <div class="floppy-disk"><span class="disk-label">CODE<br>NOTES</span><span class="disk-metal"></span><span class="disk-notch"></span></div>
+                <div class="handheld"><div class="handheld-screen"><span>CC<br><i>READY</i></span></div><div class="handheld-pad"><i></i><b></b></div><div class="handheld-buttons"><i></i><i></i></div></div>
+                <div class="mouse"><span></span></div>
+                <div class="cassette"><span></span><i></i><b></b></div>
+                <div class="ghost-lamp"><span class="ghost-head"></span><span class="ghost-foot"></span><i></i></div>
+                <div class="scene-sticker">TAKE<br>YOUR<br>TIME</div>
+                <div class="scene-depth-label">A WORK IN PROGRESS <span>✳</span></div>
+              </div>
+              <span class="sr-only">This illustration is decorative. The analyzer and history tools are available in the navigation.</span>
+            </div>
+            <div class="scene-caption"><span>01 — THE LITTLE WORKSHOP</span><span>MOVE YOUR POINTER TO LOOK AROUND <b>↗</b></span></div>
+          </div>
+        </div>
+
+        <div class="section-rule" id="overviewMetrics"><span>AT A GLANCE</span><span>YOUR WORKBENCH / LOCAL STATS</span></div>
+        <div class="stat-grid">
+          <article class="stat-card stat-card-purple"><div class="stat-head"><span>Reviews run</span><span class="stat-icon">⌘</span></div><strong id="totalStat">0</strong><small>Saved in this browser</small><span class="stat-index">01</span></article>
+          <article class="stat-card stat-card-mint"><div class="stat-head"><span>Findings spotted</span><span class="stat-icon">✳</span></div><strong id="issuesStat">0</strong><small>Across your saved reviews</small><span class="stat-index">02</span></article>
+          <article class="stat-card stat-card-orange"><div class="stat-head"><span>Average estimate</span><span class="stat-icon">↗</span></div><strong id="scoreStat">—</strong><small>A simple demo score</small><span class="stat-index">03</span></article>
+        </div>
+
+        <div class="overview-grid">
+          <article class="panel recent-panel">
+            <div class="panel-heading"><div><p class="panel-kicker">YOUR LATEST WORK</p><h2>Recent reviews</h2><p class="panel-subtitle">A few notes from your workbench.</p></div><button class="small-link" data-view="history">All reviews <span aria-hidden="true">↗</span></button></div>
+            <div id="recentList" class="recent-list"><div class="empty-state"><span class="empty-stamp" aria-hidden="true">✳</span><strong>Nothing on the desk yet</strong><p>Your first review will show up here.</p><button class="secondary-btn" data-view="analyzer">Review a snippet <span aria-hidden="true">↗</span></button></div></div>
+          </article>
+          <article class="panel quick-panel">
+            <div class="panel-heading"><div><p class="panel-kicker">A SIMPLE ROUTINE</p><h2>From draft to clearer</h2></div><span class="quick-spark" aria-hidden="true">✳</span></div>
+            <div class="routine-step"><span>01</span><div><strong>Bring a small snippet</strong><p>Paste code or drop in a file.</p></div></div>
+            <div class="routine-step"><span>02</span><div><strong>Look at the little flags</strong><p>Each note points to a pattern worth a second look.</p></div></div>
+            <div class="routine-step"><span>03</span><div><strong>Keep what helps</strong><p>Save the review and come back when you need it.</p></div></div>
+            <button class="panel-cta" data-view="analyzer">Let's solve <span aria-hidden="true">↗</span></button>
+          </article>
+        </div>
+        <div class="prototype-note"><span aria-hidden="true">ⓘ</span><p><strong>Prototype note</strong> This workshop uses simple browser-based pattern checks. It does not execute code or provide a full security review.</p><span class="note-tape" aria-hidden="true">LOCAL DEMO</span></div>
+      </section>
+
+      <section class="view" id="view-analyzer" aria-labelledby="analyzerTitle" aria-hidden="true">
+        <div class="page-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span> THE REVIEW BENCH / 02</p><h1 id="analyzerTitle" tabindex="-1">Code analyzer</h1><p class="page-subtitle">A quick, local pass for a few common patterns and readability nudges.</p></div><span class="demo-tag"><i></i> DEMO CHECKS ONLY</span></div>
+        <div class="analyzer-layout">
+          <article class="panel editor-panel">
+            <div class="editor-toolbar"><div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div><span class="editor-file">untitled-review <small>· unsaved</small></span><div class="toolbar-space"></div><label class="language-label" for="language">LANGUAGE</label><select id="language" aria-label="Programming language"><option value="Python">Python</option><option value="JavaScript">JavaScript</option><option value="Java">Java</option><option value="C">C</option><option value="C++">C++</option></select></div>
+            <div class="editor-meta"><span>CODE INPUT</span><label class="upload-label" for="fileInput">＋ Upload file</label><input id="fileInput" type="file" accept=".py,.js,.java,.c,.cpp,.txt"></div>
+            <textarea id="codeInput" spellcheck="false" aria-label="Paste code here" placeholder="# Paste a small snippet here&#10;&#10;def greet(name):&#10;    print('Hello, ' + name)" autocapitalize="off" autocomplete="off"></textarea>
+            <div class="editor-footer"><span id="lineCount">1 line · 0 characters</span><button class="clear-editor" id="clearBtn">Clear editor</button></div>
+            <button class="primary-btn analyze-btn" id="analyzeBtn"><span>Run a demo review</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+            <p class="editor-footnote"><span aria-hidden="true">⌑</span> Your snippet stays in this browser in this demo. Leave out passwords and private keys.</p>
+          </article>
+          <article class="panel result-panel" id="resultPanel" aria-live="polite"><div class="result-placeholder"><div class="result-orbit" aria-hidden="true"><span>✳</span></div><p class="panel-kicker">THE REVIEW TRAY</p><h2>Findings will land here</h2><p>Run a review to see the simple pattern checks and possible next steps.</p><div class="result-chips"><span>Readability</span><span>Common patterns</span><span>Quality estimate</span></div></div></article>
+        </div>
+        <div class="analyzer-disclaimer"><span>✳</span><p>This is a learning prototype. It does not compile or execute code, and a clean result does not prove a program is safe or error-free.</p></div>
+      </section>
+
+      <section class="view" id="view-history" aria-labelledby="historyTitle" aria-hidden="true">
+        <div class="page-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span> SAVED NOTES / 03</p><h1 id="historyTitle" tabindex="-1">Review history</h1><p class="page-subtitle">Revisit the little notes saved in this browser.</p></div><button class="secondary-btn clear-history" id="clearHistoryBtn">Clear all history</button></div>
+        <article class="panel history-panel"><div class="panel-heading"><div><p class="panel-kicker">YOUR WORKBENCH LOG</p><h2>All reviews</h2><p id="historyCount" class="panel-subtitle">0 saved reviews</p></div><span class="history-mark" aria-hidden="true">✳</span></div><div id="historyList" class="history-list"><div class="empty-state"><span class="empty-stamp" aria-hidden="true">◷</span><strong>Your notes are waiting</strong><p>Completed reviews will collect here.</p></div></div></article>
+      </section>
+      </div>
+
+      <footer class="footer"><span class="footer-brand">VYNTRIX <i>✳</i> THE CODE KEY</span><span>Make progress one line at a time.</span><span class="footer-right">LOCAL FRONTEND PROTOTYPE · V1</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
